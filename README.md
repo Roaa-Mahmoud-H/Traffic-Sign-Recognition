@@ -18,20 +18,24 @@ A web application is a **future-work proposal only**. This repository contains n
 **End-to-end detection and classification**
 
 ![Traffic sign recognition example]
+
 <img width="805" height="482" alt="pipeline_example" src="https://github.com/user-attachments/assets/6cb66f5a-48e4-45ab-974b-d057d2e1e0e0" />
 
 **Watch the tracking demo**
-![video_detect_raw in Media]
+
+**![video_detect_raw in Media]**
 
 **Examples from held-out images**
 
 ![Traffic sign recognition on unseen test images]
+
 <img width="1790" height="766" alt="unseen_test_examples" src="https://github.com/user-attachments/assets/96b22abb-cea2-41e8-9068-f1af3d256dd6" />
 
 
 **Robustness evaluation**
 
 ![End-to-end results under image conditions]
+
 <img width="613" height="374" alt="robustness_chart" src="https://github.com/user-attachments/assets/0ae6e087-0e76-4082-a8d1-135a6500ea91" />
 
 ## Notebook results
